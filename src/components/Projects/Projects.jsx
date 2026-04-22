@@ -5,6 +5,7 @@ import { useInView } from 'framer-motion'
 import { useRef } from 'react'
 import Image from 'next/image'
 import styles from './Projects.module.css'
+import { desc } from 'framer-motion/client'
 
 const Projects = () => {
   // Ref para detectar quando o componente está visível na tela
@@ -20,7 +21,7 @@ const Projects = () => {
       image: "/turbo_logo.png",
       tags: ["React", "Next.js", "Vercel"],
       github: "https://github.com/Osnigilberto",
-      demo: "https://turboexpress.vercel.app/",
+      demo: "https://turboexpress.com.br/",
       featured: true,
       needsWhiteBg: true // Fundo branco para logo transparente
     },
@@ -63,6 +64,16 @@ const Projects = () => {
       tags: ["React", "Education", "Firebase"],
       github: "https://github.com/Osnigilberto/aprende-comigo",
       demo: "https://aprendercomigo.netlify.app/",
+      featured: true
+    },
+    {
+      id: 6,
+      title: "AKEsportes",
+      description: "A comprehensive sports news and information platform covering football, basketball, volleyball, and more. Stay updated with the latest scores, news, and insights from the world of sports.",
+      image: "/logoAK.png",
+      tags: ["React", "Next.js", "Sports"],
+      github: "https://github.com/Osnigilberto//futebol-grande-floripa",
+      demo: "https://www.akesportes.com.br//",
       featured: true
     }
   ]

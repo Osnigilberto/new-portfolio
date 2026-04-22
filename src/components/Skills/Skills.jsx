@@ -42,7 +42,8 @@ const Skills = () => {
         { name: "Node.js", level: 75 },
         { name: "Firebase", level: 85 },
         { name: "Firestore", level: 85 },
-        { name: "Express.js", level: 65 }
+        { name: "Express.js", level: 65 },
+        { name: "Google Cloud", level: 85 },
       ]
     },
     tools: {
@@ -53,7 +54,8 @@ const Skills = () => {
         { name: "VS Code", level: 90 },
         { name: "Canva", level: 85 },
         { name: "Responsive Design", level: 90 },
-        { name: "Figma", level: 75 }
+        { name: "Figma", level: 75 },
+        
       ]
     }
   }
